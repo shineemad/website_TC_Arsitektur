@@ -1,0 +1,20 @@
+.loader-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--bg-color);
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.loader-percentage {
+  font-family: var(--font-display);
+  font-size: 8vw;
+  font-weight: 300;
+  color: var(--text-color);
+}

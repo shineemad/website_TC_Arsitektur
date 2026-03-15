@@ -1,0 +1,55 @@
+{
+  "logo": {
+    "type": "text",
+    "text": "TC ARCHITECTURE",
+    "imageUrl": ""
+  },
+  "navigation": [
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Studio", "href": "#about" },
+    { "label": "Contact", "href": "#footer" }
+  ],
+  "hero": {
+    "title1": "DESIGNING",
+    "title2": "SPACES",
+    "subtitle": "Award-winning architecture and interior design studio based in Melbourne.",
+    "backgroundImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop"
+  },
+  "about": {
+    "heading": "OUR PHILOSOPHY",
+    "paragraphs": [
+      "We believe architecture should be emotive, enduring, and meticulously crafted. Our process is rooted in a deep understanding of site, light, and materiality.",
+      "By blending robust minimalism with warm textures, we create spaces that resonate with their inhabitants and stand the test of time."
+    ]
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "Aura Residence",
+      "category": "Architecture & Interiors",
+      "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2070&auto=format&fit=crop"
+    },
+    {
+      "id": 2,
+      "title": "The Pavilion",
+      "category": "Residential",
+      "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=2070&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "title": "Coastal Retreat",
+      "category": "Hospitality",
+      "image": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?q=80&w=2070&auto=format&fit=crop"
+    }
+  ],
+  "contact": {
+    "address": "123 Design Avenue, Melbourne VIC 3000",
+    "email": "hello@tcarchitecture.com.au",
+    "phone": "+61 3 9000 0000",
+    "socials": [
+      { "name": "Instagram", "url": "#" },
+      { "name": "LinkedIn", "url": "#" },
+      { "name": "Pinterest", "url": "#" }
+    ]
+  }
+}
